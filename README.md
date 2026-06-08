@@ -27,8 +27,8 @@ Project_RGBD_Badminton/
   main.py                         # RGBD 实时推理主入口
   requirements.txt                # Python 相关依赖
   weights/
-    model_best.pt                 # TrackNet V3 检测模型权重
-    camera_trajectory_model.pth   # 可选 Transformer 轨迹/落点预测权重
+    model_best.pt                 # TrackNet V3 检测模型权重，链接如下：https://drive.google.com/file/d/110R3uGBZb3_Ua3_Dqh1vDGTeyB-EI6pj/view?usp=sharing
+    camera_trajectory_model.pth   # 可选 Transformer 轨迹/落点预测权重，链接如下：https://drive.google.com/file/d/1WjfSZPu4VoiRFOs5uWiN41CLjoaGoETZ/view?usp=drive_link
   src/
     realsense_camera.py           # D455 color/depth 采集和 depth->color 对齐
     rgbd_reconstruct.py           # 深度取样和 RGBD 反投影
